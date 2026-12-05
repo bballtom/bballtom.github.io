@@ -1,249 +1,9 @@
 {
-  "checkedAt": "2026-12-05T00:48",
-  "changedAt": "2026-12-05T00:48",
+  "checkedAt": "2026-12-05T10:27",
+  "changedAt": "2026-12-05T10:27",
   "timezone": "Europe/London",
   "defaultHall": "Reddish Vale High School",
   "teams": [
-    {
-      "id": "hammers",
-      "name": "Tameside Vikings Hammers",
-      "fixtures": [
-        {
-          "season": "Winter Season 26",
-          "leagueId": "54",
-          "league": "Thursday & Friday school years 9&10 basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
-          "date": "2026-12-05",
-          "time": "09:00",
-          "opponent": "Tameside Vikings Vekso",
-          "hall": "Manchester College",
-          "court": "",
-          "division": "Division 3",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T16:42",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "54",
-          "league": "Thursday & Friday school years 9&10 basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
-          "date": "2026-12-12",
-          "time": "11:30",
-          "opponent": "Lion Mountain",
-          "hall": "Manchester College",
-          "court": "",
-          "division": "Division 3",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T16:42",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "54",
-          "league": "Thursday & Friday school years 9&10 basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
-          "date": "2027-01-02",
-          "time": "09:00",
-          "opponent": "Reddish Romans",
-          "hall": "Manchester College",
-          "court": "",
-          "division": "Division 3",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T16:42",
-            "previous": null
-          }
-        }
-      ]
-    },
-    {
-      "id": "vekso",
-      "name": "Tameside Vikings Vekso",
-      "fixtures": [
-        {
-          "season": "Winter Season 26",
-          "leagueId": "54",
-          "league": "Thursday & Friday school years 9&10 basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
-          "date": "2026-12-05",
-          "time": "09:00",
-          "opponent": "Tameside Vikings Hammers",
-          "hall": "Manchester College",
-          "court": "",
-          "division": "Division 3",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T16:42",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "54",
-          "league": "Thursday & Friday school years 9&10 basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
-          "date": "2026-12-12",
-          "time": "10:40",
-          "opponent": "Black Panthers",
-          "hall": "Manchester College",
-          "court": "",
-          "division": "Division 3",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T16:42",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "54",
-          "league": "Thursday & Friday school years 9&10 basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
-          "date": "2027-01-02",
-          "time": "09:50",
-          "opponent": "Reddish Rebels",
-          "hall": "Manchester College",
-          "court": "",
-          "division": "Division 3",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T16:42",
-            "previous": null
-          }
-        }
-      ]
-    },
-    {
-      "id": "dreki",
-      "name": "Tameside Vikings Dreki",
-      "fixtures": [
-        {
-          "season": "Winter Season 26",
-          "leagueId": "59",
-          "league": "Saturday school years 7&8 basketball (boys)",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
-          "date": "2026-12-05",
-          "time": "10:10",
-          "opponent": "Glossopdale Hoops Red",
-          "hall": "Reddish Vale High School",
-          "court": "1",
-          "division": "Division 1",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-21T22:37",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "59",
-          "league": "Saturday school years 7&8 basketball (boys)",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
-          "date": "2026-12-12",
-          "time": "12:20",
-          "opponent": "Cheadle Destroyers",
-          "hall": "Manchester College",
-          "court": "",
-          "division": "Division 1",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T12:48",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "59",
-          "league": "Saturday school years 7&8 basketball (boys)",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
-          "date": "2027-01-02",
-          "time": "12:40",
-          "opponent": "Trafford Titans Y8 Sky",
-          "hall": "Reddish Vale High School",
-          "court": "2",
-          "division": "Division 1",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T14:47",
-            "previous": null
-          }
-        }
-      ]
-    },
-    {
-      "id": "guardians",
-      "name": "Tameside Vikings Guardians",
-      "fixtures": [
-        {
-          "season": "Winter Season 26",
-          "leagueId": "59",
-          "league": "Saturday school years 7&8 basketball (boys)",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
-          "date": "2026-12-05",
-          "time": "10:10",
-          "opponent": "Glossopdale Hoops Yellow",
-          "hall": "Hollinwood",
-          "court": "",
-          "division": "Division 2",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-21T22:37",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "59",
-          "league": "Saturday school years 7&8 basketball (boys)",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
-          "date": "2026-12-12",
-          "time": "12:40",
-          "opponent": "Team Red Viper",
-          "hall": "Reddish Vale High School",
-          "court": "2",
-          "division": "Division 2",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T12:48",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "59",
-          "league": "Saturday school years 7&8 basketball (boys)",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
-          "date": "2027-01-02",
-          "time": "12:40",
-          "opponent": "High Peak Brigands",
-          "hall": "Hollinwood",
-          "court": "",
-          "division": "Division 2",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T14:47",
-            "previous": null
-          }
-        }
-      ]
-    },
     {
       "id": "slayers",
       "name": "Tameside Vikings Slayers",
@@ -1068,6 +828,174 @@
           "change": {
             "type": "new",
             "detectedAt": "2026-11-21T20:38",
+            "previous": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vekso",
+      "name": "Tameside Vikings Vekso",
+      "fixtures": [
+        {
+          "season": "Winter Season 26",
+          "leagueId": "54",
+          "league": "Thursday & Friday school years 9&10 basketball",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
+          "date": "2026-12-12",
+          "time": "10:40",
+          "opponent": "Black Panthers",
+          "hall": "Manchester College",
+          "court": "",
+          "division": "Division 3",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-22T16:42",
+            "previous": null
+          }
+        },
+        {
+          "season": "Winter Season 26",
+          "leagueId": "54",
+          "league": "Thursday & Friday school years 9&10 basketball",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
+          "date": "2027-01-02",
+          "time": "09:50",
+          "opponent": "Reddish Rebels",
+          "hall": "Manchester College",
+          "court": "",
+          "division": "Division 3",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-22T16:42",
+            "previous": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hammers",
+      "name": "Tameside Vikings Hammers",
+      "fixtures": [
+        {
+          "season": "Winter Season 26",
+          "leagueId": "54",
+          "league": "Thursday & Friday school years 9&10 basketball",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
+          "date": "2026-12-12",
+          "time": "11:30",
+          "opponent": "Lion Mountain",
+          "hall": "Manchester College",
+          "court": "",
+          "division": "Division 3",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-22T16:42",
+            "previous": null
+          }
+        },
+        {
+          "season": "Winter Season 26",
+          "leagueId": "54",
+          "league": "Thursday & Friday school years 9&10 basketball",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=54",
+          "date": "2027-01-02",
+          "time": "09:00",
+          "opponent": "Reddish Romans",
+          "hall": "Manchester College",
+          "court": "",
+          "division": "Division 3",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-22T16:42",
+            "previous": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "dreki",
+      "name": "Tameside Vikings Dreki",
+      "fixtures": [
+        {
+          "season": "Winter Season 26",
+          "leagueId": "59",
+          "league": "Saturday school years 7&8 basketball (boys)",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
+          "date": "2026-12-12",
+          "time": "12:20",
+          "opponent": "Cheadle Destroyers",
+          "hall": "Manchester College",
+          "court": "",
+          "division": "Division 1",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-22T12:48",
+            "previous": null
+          }
+        },
+        {
+          "season": "Winter Season 26",
+          "leagueId": "59",
+          "league": "Saturday school years 7&8 basketball (boys)",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
+          "date": "2027-01-02",
+          "time": "12:40",
+          "opponent": "Trafford Titans Y8 Sky",
+          "hall": "Reddish Vale High School",
+          "court": "2",
+          "division": "Division 1",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-22T14:47",
+            "previous": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "guardians",
+      "name": "Tameside Vikings Guardians",
+      "fixtures": [
+        {
+          "season": "Winter Season 26",
+          "leagueId": "59",
+          "league": "Saturday school years 7&8 basketball (boys)",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
+          "date": "2026-12-12",
+          "time": "12:40",
+          "opponent": "Team Red Viper",
+          "hall": "Reddish Vale High School",
+          "court": "2",
+          "division": "Division 2",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-22T12:48",
+            "previous": null
+          }
+        },
+        {
+          "season": "Winter Season 26",
+          "leagueId": "59",
+          "league": "Saturday school years 7&8 basketball (boys)",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=59",
+          "date": "2027-01-02",
+          "time": "12:40",
+          "opponent": "High Peak Brigands",
+          "hall": "Hollinwood",
+          "court": "",
+          "division": "Division 2",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-22T14:47",
             "previous": null
           }
         }
