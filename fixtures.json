@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-05T20:15",
-  "changedAt": "2026-12-05T20:15",
+  "checkedAt": "2026-12-06T03:07",
+  "changedAt": "2026-12-06T03:07",
   "timezone": "Europe/London",
   "defaultHall": "Reddish Vale High School",
   "teams": [
@@ -608,25 +608,6 @@
       "id": "shield-maidens",
       "name": "Tameside Vikings Shield Maidens",
       "fixtures": [
-        {
-          "season": "Winter Season 26",
-          "leagueId": "60",
-          "league": "Saturday school years 7&8 basketball (girls)",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=60",
-          "date": "2026-12-05",
-          "time": "",
-          "opponent": "",
-          "hall": "",
-          "court": "",
-          "division": "",
-          "bye": true,
-          "status": "removed",
-          "change": {
-            "type": "removed",
-            "detectedAt": "2026-11-25T02:09",
-            "previous": null
-          }
-        },
         {
           "season": "Winter Season 26",
           "leagueId": "60",
