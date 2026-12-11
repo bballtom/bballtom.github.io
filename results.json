@@ -1,7 +1,52 @@
 {
-  "checkedAt": "2026-12-10T07:59",
+  "checkedAt": "2026-12-11T09:31",
   "timezone": "Europe/London",
   "results": [
+    {
+      "season": "Winter Season 26",
+      "leagueId": "55",
+      "league": "Thursday & Friday under 18s basketball basketball",
+      "division": "Division 2",
+      "date": "2026-12-10",
+      "time": "19:30",
+      "team": "Tameside Vikings Ravens",
+      "teamId": "ravens",
+      "opponent": "Manchester Mavericks",
+      "teamScore": 22,
+      "opponentScore": 34,
+      "outcome": "loss",
+      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-results-winter/?id=55&season=9"
+    },
+    {
+      "season": "Winter Season 26",
+      "leagueId": "55",
+      "league": "Thursday & Friday under 18s basketball basketball",
+      "division": "Premier Division",
+      "date": "2026-12-10",
+      "time": "19:30",
+      "team": "Tameside Vikings Valhalla",
+      "teamId": "valhalla",
+      "opponent": "Ravens Black",
+      "teamScore": 63,
+      "opponentScore": 84,
+      "outcome": "loss",
+      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-results-winter/?id=55&season=9"
+    },
+    {
+      "season": "Winter Season 26",
+      "leagueId": "54",
+      "league": "Thursday & Friday school years 9&10 basketball",
+      "division": "Division 1",
+      "date": "2026-12-10",
+      "time": "18:40",
+      "team": "Tameside Vikings Warriors",
+      "teamId": "warriors",
+      "opponent": "Blue Whale Sports 9/10 Boys",
+      "teamScore": 62,
+      "opponentScore": 12,
+      "outcome": "win",
+      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-results-winter/?id=54&season=9"
+    },
     {
       "season": "Winter Season 26",
       "leagueId": "58",
