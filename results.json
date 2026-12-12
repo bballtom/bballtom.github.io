@@ -1,7 +1,52 @@
 {
-  "checkedAt": "2026-12-11T09:31",
+  "checkedAt": "2026-12-12T09:59",
   "timezone": "Europe/London",
   "results": [
+    {
+      "season": "Winter Season 26",
+      "leagueId": "61",
+      "league": "Saturday school years 9&10 basketball (girls)",
+      "division": "Premier Division",
+      "date": "2026-12-12",
+      "time": "09:20",
+      "team": "Tameside Vikings Valkyries",
+      "teamId": "valkyries",
+      "opponent": "Spirits",
+      "teamScore": 20,
+      "opponentScore": 0,
+      "outcome": "win",
+      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-results-winter/?id=61&season=9"
+    },
+    {
+      "season": "Winter Season 26",
+      "leagueId": "55",
+      "league": "Thursday & Friday under 18s basketball basketball",
+      "division": "Division 1",
+      "date": "2026-12-11",
+      "time": "19:20",
+      "team": "Tameside Vikings Ballers",
+      "teamId": "ballers",
+      "opponent": "Trafford Titans U18 Orange",
+      "teamScore": 39,
+      "opponentScore": 48,
+      "outcome": "loss",
+      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-results-winter/?id=55&season=9"
+    },
+    {
+      "season": "Winter Season 26",
+      "leagueId": "54",
+      "league": "Thursday & Friday school years 9&10 basketball",
+      "division": "Premier Division",
+      "date": "2026-12-11",
+      "time": "17:40",
+      "team": "Tameside Vikings Berserkers",
+      "teamId": "berserkers",
+      "opponent": "Phoenix Orange",
+      "teamScore": 30,
+      "opponentScore": 32,
+      "outcome": "loss",
+      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-results-winter/?id=54&season=9"
+    },
     {
       "season": "Winter Season 26",
       "leagueId": "55",
