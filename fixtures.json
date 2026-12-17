@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-17T18:54",
-  "changedAt": "2026-12-17T18:54",
+  "checkedAt": "2026-12-17T23:29",
+  "changedAt": "2026-12-17T23:29",
   "timezone": "Europe/London",
   "defaultHall": "Reddish Vale High School",
   "teams": [
@@ -229,17 +229,41 @@
           "leagueId": "55",
           "league": "Thursday & Friday under 18s basketball basketball",
           "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=55",
-          "date": "2027-01-14",
-          "time": "19:30",
+          "date": "2027-01-08",
+          "time": "",
+          "opponent": "",
+          "hall": "",
+          "court": "",
+          "division": "",
+          "bye": true,
+          "status": "bye",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-12-17T23:29",
+            "previous": null
+          }
+        },
+        {
+          "season": "Winter Season 26",
+          "leagueId": "55",
+          "league": "Thursday & Friday under 18s basketball basketball",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=55",
+          "date": "2027-01-15",
+          "time": "20:10",
           "opponent": "Tornados",
           "hall": "Reddish Vale High School",
-          "court": "1",
+          "court": "3",
           "division": "Division 1",
           "status": "scheduled",
           "change": {
-            "type": "new",
-            "detectedAt": "2026-11-20T22:44",
-            "previous": null
+            "type": "moved",
+            "detectedAt": "2026-12-17T23:29",
+            "previous": {
+              "date": "2027-01-14",
+              "time": "19:30",
+              "hall": "Reddish Vale High School",
+              "court": "1"
+            }
           }
         }
       ]
