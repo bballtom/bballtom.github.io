@@ -1,69 +1,9 @@
 {
-  "checkedAt": "2026-12-18T12:23",
-  "changedAt": "2026-12-17T23:29",
+  "checkedAt": "2026-12-18T18:43",
+  "changedAt": "2026-12-18T18:43",
   "timezone": "Europe/London",
   "defaultHall": "Reddish Vale High School",
   "teams": [
-    {
-      "id": "ravens",
-      "name": "Tameside Vikings Ravens",
-      "fixtures": [
-        {
-          "season": "Winter Season 26",
-          "leagueId": "55",
-          "league": "Thursday & Friday under 18s basketball basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=55",
-          "date": "2026-12-18",
-          "time": "17:40",
-          "opponent": "North Manchester Falcons",
-          "hall": "Reddish Vale High School",
-          "court": "1",
-          "division": "Division 2",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-20T22:44",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "55",
-          "league": "Thursday & Friday under 18s basketball basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=55",
-          "date": "2027-01-08",
-          "time": "21:00",
-          "opponent": "Evo Elite",
-          "hall": "Reddish Vale High School",
-          "court": "3",
-          "division": "Division 2",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-20T22:44",
-            "previous": null
-          }
-        },
-        {
-          "season": "Winter Season 26",
-          "leagueId": "55",
-          "league": "Thursday & Friday under 18s basketball basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=55",
-          "date": "2027-01-14",
-          "time": "19:30",
-          "opponent": "Stockport Sharks",
-          "hall": "Reddish Vale High School",
-          "court": "3",
-          "division": "Division 2",
-          "status": "scheduled",
-          "change": {
-            "type": "new",
-            "detectedAt": "2026-11-20T22:44",
-            "previous": null
-          }
-        }
-      ]
-    },
     {
       "id": "warriors",
       "name": "Tameside Vikings Warriors",
@@ -545,6 +485,48 @@
           "change": {
             "type": "new",
             "detectedAt": "2026-11-20T20:47",
+            "previous": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ravens",
+      "name": "Tameside Vikings Ravens",
+      "fixtures": [
+        {
+          "season": "Winter Season 26",
+          "leagueId": "55",
+          "league": "Thursday & Friday under 18s basketball basketball",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=55",
+          "date": "2027-01-08",
+          "time": "21:00",
+          "opponent": "Evo Elite",
+          "hall": "Reddish Vale High School",
+          "court": "3",
+          "division": "Division 2",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-20T22:44",
+            "previous": null
+          }
+        },
+        {
+          "season": "Winter Season 26",
+          "leagueId": "55",
+          "league": "Thursday & Friday under 18s basketball basketball",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=55",
+          "date": "2027-01-14",
+          "time": "19:30",
+          "opponent": "Stockport Sharks",
+          "hall": "Reddish Vale High School",
+          "court": "3",
+          "division": "Division 2",
+          "status": "scheduled",
+          "change": {
+            "type": "new",
+            "detectedAt": "2026-11-20T22:44",
             "previous": null
           }
         }
