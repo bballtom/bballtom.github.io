@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T22:42",
+  "checkedAt": "2026-12-18T22:40",
   "timezone": "Europe/London",
   "season": "Winter Season 26",
   "tables": [
@@ -784,69 +784,69 @@
       "rows": [
         {
           "position": 1,
-          "team": "Blue Whale Sports 9/10 Boys",
-          "played": 9,
-          "won": 6,
-          "drawn": 1,
-          "lost": 2,
+          "team": "Tameside Vikings - Warriors",
+          "played": 10,
+          "won": 4,
+          "drawn": 6,
+          "lost": 0,
+          "byes": 0,
+          "walkovers": 0,
+          "points": 24
+        },
+        {
+          "position": 2,
+          "team": "Red tigers",
+          "played": 10,
+          "won": 5,
+          "drawn": 0,
+          "lost": 4,
+          "byes": 1,
+          "walkovers": 0,
+          "points": 22
+        },
+        {
+          "position": 3,
+          "team": "Trafford Titans Y10",
+          "played": 10,
+          "won": 3,
+          "drawn": 6,
+          "lost": 1,
           "byes": 0,
           "walkovers": 0,
           "points": 22
         },
         {
-          "position": 2,
-          "team": "Red tigers",
-          "played": 9,
+          "position": 4,
+          "team": "Macc town raiders dirk",
+          "played": 10,
           "won": 5,
           "drawn": 0,
-          "lost": 3,
+          "lost": 4,
           "byes": 1,
           "walkovers": 0,
-          "points": 21
-        },
-        {
-          "position": 3,
-          "team": "Tameside Vikings - Warriors",
-          "played": 8,
-          "won": 3,
-          "drawn": 6,
-          "lost": 0,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 21
-        },
-        {
-          "position": 4,
-          "team": "Poynton Pirates",
-          "played": 9,
-          "won": 4,
-          "drawn": 1,
-          "lost": 3,
-          "byes": 1,
-          "walkovers": 0,
-          "points": 20
+          "points": 22
         },
         {
           "position": 5,
-          "team": "Trafford Titans Y10",
-          "played": 8,
-          "won": 2,
-          "drawn": 6,
-          "lost": 1,
-          "byes": 0,
+          "team": "Poynton Pirates",
+          "played": 10,
+          "won": 4,
+          "drawn": 1,
+          "lost": 4,
+          "byes": 1,
           "walkovers": 0,
-          "points": 19
+          "points": 21
         },
         {
           "position": 6,
           "team": "Raptors",
-          "played": 9,
+          "played": 10,
           "won": 0,
           "drawn": 0,
-          "lost": 8,
+          "lost": 9,
           "byes": 1,
           "walkovers": 0,
-          "points": 11
+          "points": 12
         }
       ]
     },
@@ -860,79 +860,79 @@
         {
           "position": 1,
           "team": "Stingrays",
-          "played": 9,
-          "won": 8,
+          "played": 10,
+          "won": 9,
           "drawn": 0,
           "lost": 0,
           "byes": 1,
           "walkovers": 0,
-          "points": 27
+          "points": 30
         },
         {
           "position": 2,
-          "team": "Globetrotters",
-          "played": 9,
+          "team": "Cheadle Reapers",
+          "played": 10,
           "won": 7,
           "drawn": 0,
-          "lost": 1,
+          "lost": 2,
           "byes": 1,
           "walkovers": 0,
-          "points": 25
+          "points": 26
         },
         {
           "position": 3,
-          "team": "Phoenix Orange",
-          "played": 9,
+          "team": "Globetrotters",
+          "played": 10,
           "won": 7,
           "drawn": 0,
-          "lost": 1,
+          "lost": 2,
           "byes": 1,
           "walkovers": 0,
-          "points": 25
+          "points": 26
         },
         {
           "position": 4,
-          "team": "Cheadle Reapers",
+          "team": "Phoenix Orange",
           "played": 10,
-          "won": 6,
+          "won": 7,
           "drawn": 0,
-          "lost": 3,
+          "lost": 2,
           "byes": 1,
           "walkovers": 0,
-          "points": 24
+          "points": 26
         },
         {
           "position": 5,
-          "team": "Tameside Vikings - Berserkers",
+          "team": "SK Nukes Green",
           "played": 10,
           "won": 4,
-          "drawn": 0,
-          "lost": 3,
-          "byes": 2,
-          "walkovers": 1,
-          "points": 21
-        },
-        {
-          "position": 6,
-          "team": "SK Nukes Green",
-          "played": 9,
-          "won": 3,
           "drawn": 0,
           "lost": 4,
           "byes": 2,
           "walkovers": 0,
-          "points": 19
+          "points": 22
         },
         {
-          "position": 7,
+          "position": 6,
           "team": "Mannchester Bulls 9-10",
-          "played": 9,
+          "played": 10,
           "won": 3,
           "drawn": 0,
           "lost": 5,
-          "byes": 1,
+          "byes": 2,
           "walkovers": 0,
-          "points": 17
+          "points": 20
+        },
+        {
+          "position": 7,
+          "team": "Tameside Vikings - Berserkers",
+          "played": 10,
+          "won": 3,
+          "drawn": 0,
+          "lost": 4,
+          "byes": 2,
+          "walkovers": 1,
+          "points": 19
         }
       ]
     },
@@ -946,79 +946,79 @@
         {
           "position": 1,
           "team": "Tornados",
-          "played": 9,
-          "won": 9,
+          "played": 10,
+          "won": 10,
           "drawn": 0,
           "lost": 0,
           "byes": 0,
           "walkovers": 0,
-          "points": 27
+          "points": 30
         },
         {
           "position": 2,
           "team": "Trafford Titans U18 Orange",
-          "played": 9,
-          "won": 6,
+          "played": 10,
+          "won": 7,
           "drawn": 0,
           "lost": 3,
           "byes": 0,
           "walkovers": 0,
-          "points": 21
+          "points": 24
         },
         {
           "position": 3,
-          "team": "Poynton Pirates",
-          "played": 9,
-          "won": 0,
-          "drawn": 7,
-          "lost": 1,
-          "byes": 1,
-          "walkovers": 0,
-          "points": 18
-        },
-        {
-          "position": 4,
-          "team": "Macc town alex",
-          "played": 9,
-          "won": 3,
-          "drawn": 1,
-          "lost": 4,
-          "byes": 1,
-          "walkovers": 0,
-          "points": 18
-        },
-        {
-          "position": 5,
           "team": "Glossop Giants",
-          "played": 9,
+          "played": 10,
           "won": 1,
           "drawn": 6,
           "lost": 2,
-          "byes": 0,
+          "byes": 1,
           "walkovers": 0,
-          "points": 17
+          "points": 20
+        },
+        {
+          "position": 4,
+          "team": "Poynton Pirates",
+          "played": 10,
+          "won": 0,
+          "drawn": 7,
+          "lost": 2,
+          "byes": 1,
+          "walkovers": 0,
+          "points": 19
+        },
+        {
+          "position": 5,
+          "team": "Macc town alex",
+          "played": 10,
+          "won": 3,
+          "drawn": 1,
+          "lost": 5,
+          "byes": 1,
+          "walkovers": 0,
+          "points": 19
         },
         {
           "position": 6,
           "team": "Tameside Vikings Ballers",
-          "played": 9,
-          "won": 3,
+          "played": 10,
+          "won": 4,
           "drawn": 0,
           "lost": 6,
           "byes": 0,
           "walkovers": 0,
-          "points": 15
+          "points": 18
         },
         {
           "position": 7,
           "team": "High Peak Brigands",
-          "played": 9,
+          "played": 10,
           "won": 2,
           "drawn": 0,
-          "lost": 7,
+          "lost": 8,
           "byes": 0,
           "walkovers": 0,
-          "points": 13
+          "points": 14
         }
       ]
     },
@@ -1032,16 +1032,27 @@
         {
           "position": 1,
           "team": "Stockport Sharks",
-          "played": 9,
-          "won": 7,
+          "played": 10,
+          "won": 8,
           "drawn": 0,
           "lost": 2,
           "byes": 0,
           "walkovers": 0,
-          "points": 23
+          "points": 26
         },
         {
           "position": 2,
+          "team": "North Manchester Falcons",
+          "played": 10,
+          "won": 7,
+          "drawn": 0,
+          "lost": 2,
+          "byes": 0,
+          "walkovers": 1,
+          "points": 23
+        },
+        {
+          "position": 3,
           "team": "Reddish Reapers White",
           "played": 10,
           "won": 6,
@@ -1050,17 +1061,6 @@
           "byes": 0,
           "walkovers": 1,
           "points": 21
-        },
-        {
-          "position": 3,
-          "team": "North Manchester Falcons",
-          "played": 9,
-          "won": 6,
-          "drawn": 0,
-          "lost": 2,
-          "byes": 0,
-          "walkovers": 1,
-          "points": 20
         },
         {
           "position": 4,
@@ -1087,24 +1087,24 @@
         {
           "position": 6,
           "team": "Manchester Mavericks",
-          "played": 9,
+          "played": 10,
           "won": 1,
           "drawn": 6,
-          "lost": 2,
+          "lost": 3,
           "byes": 0,
           "walkovers": 0,
-          "points": 17
+          "points": 18
         },
         {
           "position": 7,
           "team": "Tameside Vikings - Ravens",
-          "played": 9,
+          "played": 10,
           "won": 2,
           "drawn": 0,
-          "lost": 7,
+          "lost": 8,
           "byes": 0,
           "walkovers": 0,
-          "points": 13
+          "points": 14
         },
         {
           "position": 8,
@@ -1140,13 +1140,13 @@
         {
           "position": 1,
           "team": "Southside Sharks U18's",
-          "played": 9,
-          "won": 9,
+          "played": 10,
+          "won": 10,
           "drawn": 0,
           "lost": 0,
           "byes": 0,
           "walkovers": 0,
-          "points": 27
+          "points": 30
         },
         {
           "position": 2,
@@ -1161,6 +1161,17 @@
         },
         {
           "position": 3,
+          "team": "Teal Dragons",
+          "played": 10,
+          "won": 7,
+          "drawn": 0,
+          "lost": 3,
+          "byes": 0,
+          "walkovers": 0,
+          "points": 24
+        },
+        {
+          "position": 4,
           "team": "Reddish Royals",
           "played": 10,
           "won": 6,
@@ -1171,37 +1182,26 @@
           "points": 23
         },
         {
-          "position": 4,
-          "team": "Tameside Vikings - Valhalla",
-          "played": 9,
-          "won": 6,
-          "drawn": 0,
-          "lost": 3,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 21
-        },
-        {
           "position": 5,
-          "team": "Teal Dragons",
-          "played": 9,
+          "team": "Tameside Vikings - Valhalla",
+          "played": 10,
           "won": 6,
-          "drawn": 0,
-          "lost": 3,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 21
-        },
-        {
-          "position": 6,
-          "team": "Ravens Black",
-          "played": 9,
-          "won": 5,
           "drawn": 0,
           "lost": 4,
           "byes": 0,
           "walkovers": 0,
-          "points": 19
+          "points": 22
+        },
+        {
+          "position": 6,
+          "team": "Ravens Black",
+          "played": 10,
+          "won": 5,
+          "drawn": 0,
+          "lost": 5,
+          "byes": 0,
+          "walkovers": 0,
+          "points": 20
         },
         {
           "position": 7,
