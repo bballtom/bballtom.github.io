@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T02:14",
+  "checkedAt": "2026-12-30T00:13",
   "timezone": "Europe/London",
   "season": "Winter Season 26",
   "tables": [
@@ -196,69 +196,47 @@
       ]
     },
     {
-      "id": "58|832",
+      "id": "58|845",
       "leagueId": "58",
       "league": "Saturday school years 5&6 basketball",
-      "division": "Division 2",
-      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-league/?id=58%7C832",
+      "division": "Division 3",
+      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-league/?id=58%7C845",
       "rows": [
         {
           "position": 1,
-          "team": "Phoenix Flames",
-          "played": 9,
-          "won": 8,
-          "drawn": 0,
-          "lost": 0,
-          "byes": 1,
-          "walkovers": 0,
-          "points": 27
-        },
-        {
-          "position": 2,
-          "team": "Blue Whale sports 5/6",
-          "played": 9,
-          "won": 7,
-          "drawn": 0,
-          "lost": 2,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 23
-        },
-        {
-          "position": 3,
-          "team": "Trafford Titans Yr5",
+          "team": "Heaton Hornets",
           "played": 9,
           "won": 5,
           "drawn": 0,
+          "lost": 3,
+          "byes": 1,
+          "walkovers": 0,
+          "points": 21
+        },
+        {
+          "position": 2,
+          "team": "Cheadle Cougars",
+          "played": 9,
+          "won": 4,
+          "drawn": 0,
           "lost": 4,
-          "byes": 0,
+          "byes": 1,
           "walkovers": 0,
           "points": 19
         },
         {
-          "position": 4,
-          "team": "Heaton Warriors",
+          "position": 3,
+          "team": "Reddish Hawks",
           "played": 9,
-          "won": 4,
-          "drawn": 1,
-          "lost": 4,
+          "won": 2,
+          "drawn": 6,
+          "lost": 0,
           "byes": 0,
-          "walkovers": 0,
+          "walkovers": 1,
           "points": 18
         },
         {
-          "position": 5,
-          "team": "Glossopdale Hoops Purple",
-          "played": 9,
-          "won": 3,
-          "drawn": 2,
-          "lost": 4,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 17
-        },
-        {
-          "position": 6,
+          "position": 4,
           "team": "Tameside Vikings-Tornadoes",
           "played": 9,
           "won": 2,
@@ -267,6 +245,17 @@
           "byes": 0,
           "walkovers": 1,
           "points": 13
+        },
+        {
+          "position": 5,
+          "team": "Reddish Rumble",
+          "played": 9,
+          "won": 2,
+          "drawn": 0,
+          "lost": 6,
+          "byes": 0,
+          "walkovers": 1,
+          "points": 12
         }
       ]
     },
@@ -276,81 +265,6 @@
       "league": "Saturday school years 7&8 basketball (boys)",
       "division": "Premier Division",
       "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-league/?id=59%7C833",
-      "rows": [
-        {
-          "position": 1,
-          "team": "MBC Soldiers",
-          "played": 9,
-          "won": 8,
-          "drawn": 0,
-          "lost": 1,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 25
-        },
-        {
-          "position": 2,
-          "team": "Manchester Bulls",
-          "played": 9,
-          "won": 8,
-          "drawn": 0,
-          "lost": 0,
-          "byes": 0,
-          "walkovers": 1,
-          "points": 24
-        },
-        {
-          "position": 3,
-          "team": "MBC Hornets",
-          "played": 9,
-          "won": 6,
-          "drawn": 0,
-          "lost": 3,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 21
-        },
-        {
-          "position": 4,
-          "team": "MBC SWARM",
-          "played": 9,
-          "won": 5,
-          "drawn": 0,
-          "lost": 4,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 19
-        },
-        {
-          "position": 5,
-          "team": "Tameside Vikings Thunder",
-          "played": 9,
-          "won": 6,
-          "drawn": 0,
-          "lost": 1,
-          "byes": 0,
-          "walkovers": 2,
-          "points": 19
-        },
-        {
-          "position": 6,
-          "team": "ABC Basketball Y7/8",
-          "played": 9,
-          "won": 3,
-          "drawn": 0,
-          "lost": 6,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 15
-        }
-      ]
-    },
-    {
-      "id": "59|834",
-      "leagueId": "59",
-      "league": "Saturday school years 7&8 basketball (boys)",
-      "division": "Division 1",
-      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-league/?id=59%7C834",
       "rows": [
         {
           "position": 1,
@@ -365,29 +279,29 @@
         },
         {
           "position": 2,
-          "team": "Southside Lions 7&8",
+          "team": "MBC Soldiers",
           "played": 9,
-          "won": 3,
-          "drawn": 6,
-          "lost": 0,
+          "won": 8,
+          "drawn": 0,
+          "lost": 1,
           "byes": 0,
           "walkovers": 0,
-          "points": 21
+          "points": 25
         },
         {
           "position": 3,
-          "team": "Trafford Titans Y8 Sky",
+          "team": "Manchester Bulls",
           "played": 9,
-          "won": 3,
-          "drawn": 6,
+          "won": 8,
+          "drawn": 0,
           "lost": 0,
           "byes": 0,
-          "walkovers": 0,
-          "points": 21
+          "walkovers": 1,
+          "points": 24
         },
         {
           "position": 4,
-          "team": "Trafford Titans Y8 Orange",
+          "team": "MBC Hornets",
           "played": 9,
           "won": 6,
           "drawn": 0,
@@ -398,147 +312,48 @@
         },
         {
           "position": 5,
-          "team": "MBC Buzz City Ballers",
+          "team": "MBC SWARM",
           "played": 9,
-          "won": 4,
+          "won": 5,
           "drawn": 0,
           "lost": 4,
-          "byes": 1,
+          "byes": 0,
           "walkovers": 0,
           "points": 19
         },
         {
           "position": 6,
-          "team": "Macc Town Raiders Zac",
+          "team": "Tameside Vikings Thunder",
           "played": 9,
-          "won": 0,
-          "drawn": 6,
-          "lost": 2,
-          "byes": 1,
-          "walkovers": 0,
-          "points": 17
+          "won": 6,
+          "drawn": 0,
+          "lost": 1,
+          "byes": 0,
+          "walkovers": 2,
+          "points": 19
         },
         {
           "position": 7,
-          "team": "Glossopdale Hoops Red",
+          "team": "ABC Basketball Y7/8",
           "played": 9,
-          "won": 4,
+          "won": 3,
           "drawn": 0,
-          "lost": 4,
-          "byes": 0,
-          "walkovers": 1,
-          "points": 16
-        },
-        {
-          "position": 8,
-          "team": "Trafford Titans YR7 Orange",
-          "played": 9,
-          "won": 2,
-          "drawn": 0,
-          "lost": 7,
+          "lost": 6,
           "byes": 0,
           "walkovers": 0,
-          "points": 13
-        },
-        {
-          "position": 9,
-          "team": "Cheadle Destroyers",
-          "played": 9,
-          "won": 1,
-          "drawn": 0,
-          "lost": 7,
-          "byes": 0,
-          "walkovers": 1,
-          "points": 10
+          "points": 15
         }
       ]
     },
     {
-      "id": "59|835",
+      "id": "59|877",
       "leagueId": "59",
       "league": "Saturday school years 7&8 basketball (boys)",
-      "division": "Division 2",
-      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-league/?id=59%7C835",
+      "division": "Division 3",
+      "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-league/?id=59%7C877",
       "rows": [
         {
           "position": 1,
-          "team": "SK Nukes Saints",
-          "played": 9,
-          "won": 7,
-          "drawn": 0,
-          "lost": 1,
-          "byes": 0,
-          "walkovers": 1,
-          "points": 22
-        },
-        {
-          "position": 2,
-          "team": "Reddish Romans U13",
-          "played": 9,
-          "won": 6,
-          "drawn": 0,
-          "lost": 3,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 21
-        },
-        {
-          "position": 3,
-          "team": "Raiders",
-          "played": 9,
-          "won": 6,
-          "drawn": 0,
-          "lost": 3,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 21
-        },
-        {
-          "position": 4,
-          "team": "Stockport Storm",
-          "played": 9,
-          "won": 6,
-          "drawn": 0,
-          "lost": 2,
-          "byes": 0,
-          "walkovers": 1,
-          "points": 20
-        },
-        {
-          "position": 5,
-          "team": "Glossopdale Hoops Yellow",
-          "played": 9,
-          "won": 4,
-          "drawn": 0,
-          "lost": 5,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 17
-        },
-        {
-          "position": 6,
-          "team": "High Peak Brigands",
-          "played": 9,
-          "won": 1,
-          "drawn": 6,
-          "lost": 2,
-          "byes": 0,
-          "walkovers": 0,
-          "points": 17
-        },
-        {
-          "position": 7,
-          "team": "Black panthers 7/8",
-          "played": 9,
-          "won": 1,
-          "drawn": 6,
-          "lost": 1,
-          "byes": 0,
-          "walkovers": 1,
-          "points": 16
-        },
-        {
-          "position": 8,
           "team": "Tameside Vikings - Guardians",
           "played": 9,
           "won": 2,
@@ -549,7 +364,7 @@
           "points": 14
         },
         {
-          "position": 9,
+          "position": 2,
           "team": "Team Red Viper",
           "played": 9,
           "won": 1,
@@ -560,15 +375,48 @@
           "points": 13
         },
         {
-          "position": 10,
+          "position": 3,
           "team": "Reddish Eagles Silver",
           "played": 7,
           "won": 0,
-          "drawn": 2,
+          "drawn": 0,
           "lost": 6,
           "byes": 1,
           "walkovers": 0,
-          "points": 13
+          "points": 9
+        },
+        {
+          "position": 4,
+          "team": "Black panthers 7/8",
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "byes": 0,
+          "walkovers": 1,
+          "points": 4
+        },
+        {
+          "position": 5,
+          "team": "Blue whale sport 7/8 Boys",
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "byes": 0,
+          "walkovers": 0,
+          "points": 0
+        },
+        {
+          "position": 6,
+          "team": "ManHkers Jr.",
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "byes": 0,
+          "walkovers": 0,
+          "points": 0
         }
       ]
     },
