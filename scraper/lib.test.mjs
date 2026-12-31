@@ -213,6 +213,26 @@ test('a later time change stays visible, and a played game is dropped', () => {
   assert.equal(afterTip.length, 0)
 })
 
+test('a game marked new can still change later', () => {
+  const original = slayers()[0]
+  const markedNew = {
+    ...original,
+    change: { type: 'new', detectedAt: '2026-10-19T20:00', previous: null },
+  }
+  const movedHtml = sampleHtml.replace('11:00', '12:10')
+  const moved = readFixtures(movedHtml, {
+    leagueId: '57',
+    leagueLabel: 'Saturday school years 3&4 basketball - Winter Season 26',
+    sourceUrl: 'https://example.test/?id=57',
+    defaultHall: 'Reddish Vale High School',
+    teamPattern: 'tameside\\s*vikings',
+  })
+  const updated = diffFixtures([markedNew], moved, '2026-10-20T09:00')
+  assert.equal(updated[0].time, '12:10')
+  assert.equal(updated[0].change.type, 'updated')
+  assert.equal(updated[0].change.previous.time, '11:00')
+})
+
 test('a future game that disappears is kept as cancelled until tip-off', () => {
   const original = slayers()
   const removed = diffFixtures(original, [], '2026-10-19T20:00')

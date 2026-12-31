@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-29T09:20",
-  "changedAt": "2026-12-18T23:29",
+  "checkedAt": "2026-12-31T17:57",
+  "changedAt": "2026-12-31T17:57",
   "timezone": "Europe/London",
   "defaultHall": "Reddish Vale High School",
   "teams": [
@@ -149,6 +149,32 @@
       ]
     },
     {
+      "id": "slayers",
+      "name": "Tameside Vikings Slayers",
+      "fixtures": [
+        {
+          "season": "Winter Season 26",
+          "leagueId": "57",
+          "league": "Saturday school years 3&4 basketball",
+          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=57",
+          "date": "2027-01-02",
+          "time": "11:50",
+          "opponent": "Southside Wildcats",
+          "hall": "Reddish Vale High School",
+          "court": "3",
+          "division": "Division 2",
+          "status": "scheduled",
+          "change": {
+            "type": "updated",
+            "detectedAt": "2026-12-31T17:57",
+            "previous": {
+              "division": "Division 1"
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "tornadoes",
       "name": "Tameside Vikings Tornadoes",
       "fixtures": [
@@ -162,12 +188,14 @@
           "opponent": "Heaton Warriors",
           "hall": "Reddish Vale High School",
           "court": "2",
-          "division": "Division 2",
+          "division": "",
           "status": "scheduled",
           "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T14:47",
-            "previous": null
+            "type": "updated",
+            "detectedAt": "2026-12-31T17:57",
+            "previous": {
+              "division": "Division 2"
+            }
           }
         }
       ]
@@ -186,12 +214,14 @@
           "opponent": "Trafford Titans Y8 Sky",
           "hall": "Reddish Vale High School",
           "court": "2",
-          "division": "Division 1",
+          "division": "",
           "status": "scheduled",
           "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T14:47",
-            "previous": null
+            "type": "updated",
+            "detectedAt": "2026-12-31T17:57",
+            "previous": {
+              "division": "Division 1"
+            }
           }
         }
       ]
@@ -210,12 +240,14 @@
           "opponent": "High Peak Brigands",
           "hall": "Hollinwood",
           "court": "",
-          "division": "Division 2",
+          "division": "",
           "status": "scheduled",
           "change": {
-            "type": "new",
-            "detectedAt": "2026-11-22T14:47",
-            "previous": null
+            "type": "updated",
+            "detectedAt": "2026-12-31T17:57",
+            "previous": {
+              "division": "Division 2"
+            }
           }
         }
       ]
@@ -473,30 +505,6 @@
           "change": {
             "type": "new",
             "detectedAt": "2026-11-20T22:44",
-            "previous": null
-          }
-        }
-      ]
-    },
-    {
-      "id": "slayers",
-      "name": "Tameside Vikings Slayers",
-      "fixtures": [
-        {
-          "season": "Winter Season 26",
-          "leagueId": "57",
-          "league": "Saturday school years 3&4 basketball",
-          "sourceUrl": "https://www.sportforallcentres.co.uk/basketball/stockport-basketball-fixtures/?id=57",
-          "date": "2027-01-02",
-          "time": "11:50",
-          "opponent": "Southside Wildcats",
-          "hall": "Reddish Vale High School",
-          "court": "3",
-          "division": "Division 1",
-          "status": "removed",
-          "change": {
-            "type": "removed",
-            "detectedAt": "2026-12-17T18:54",
             "previous": null
           }
         }

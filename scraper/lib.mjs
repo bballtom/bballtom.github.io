@@ -453,10 +453,12 @@ function previousValues(origin, fresh) {
   return previous
 }
 
-function samePrevious(left = {}, right = {}) {
-  const keys = new Set([...Object.keys(left), ...Object.keys(right)])
+function samePrevious(left, right) {
+  const previous = left ?? {}
+  const next = right ?? {}
+  const keys = new Set([...Object.keys(previous), ...Object.keys(next)])
   for (const key of keys) {
-    if (left[key] !== right[key]) return false
+    if (previous[key] !== next[key]) return false
   }
   return true
 }
