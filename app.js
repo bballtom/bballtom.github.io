@@ -1,4 +1,4 @@
-import { ageGroup, changeSummary, dateLabel, formatPlace, formatTableWhatsApp, formatWhatsApp, meetingsAgainst, recentResults } from './format.mjs'
+import { ageGroup, changeIsCurrent, changeSummary, dateLabel, formatPlace, formatTableWhatsApp, formatWhatsApp, meetingsAgainst, recentResults } from './format.mjs'
 
 const app = document.querySelector('#app')
 const checked = document.querySelector('#checked')
@@ -64,9 +64,21 @@ function stampLabel(stamp) {
   return `${dateLabel(date, stamp)}, ${time}`
 }
 
+function nowStamp() {
+  return new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'Europe/London',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23',
+  }).format(new Date()).replace(' ', 'T')
+}
+
 function pill(fixture) {
   if (fixture.status === 'removed') return '<span class="pill removed">Cancelled</span>'
-  if (!fixture.change) return ''
+  if (!fixture.change || !changeIsCurrent(fixture, nowStamp())) return ''
   const labels = { new: 'New', updated: 'Changed', moved: 'Moved', removed: 'Cancelled' }
   return `<span class="pill ${fixture.change.type}">${labels[fixture.change.type] ?? 'Changed'}</span>`
 }
@@ -177,6 +189,10 @@ function countCell(value) {
   return value == null || value === '' ? '–' : value
 }
 
+function standingStats(row) {
+  return `Played ${countCell(row.played)}, won ${countCell(row.won)}, drawn ${countCell(row.drawn)}, lost ${countCell(row.lost)}, byes ${countCell(row.byes)}, walkovers ${countCell(row.walkovers)}, ${countCell(row.points)} points`
+}
+
 function standingsHtml(team) {
   const table = standingsFor(team)
   if (!table) return ''
@@ -184,30 +200,16 @@ function standingsHtml(team) {
   return `<section class="standings">
     <h2>${escapeHtml(table.division || 'League table')}</h2>
     <p class="league">${escapeHtml(table.league)}</p>
-    <div class="standings-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th class="pos" aria-label="Position"></th><th>Team</th><th>P</th><th>W</th>
-            <th title="Drawn">D</th><th>L</th>
-            <th title="Byes">Bye</th><th title="Walkovers">W/O</th><th>Pts</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${table.rows.map((row) => `<tr class="${sameName(row.team, team.name) ? 'us' : ''}">
-            <td>${row.position}</td>
-            <td>${escapeHtml(shortTeam(row.team))}</td>
-            <td>${countCell(row.played)}</td>
-            <td>${countCell(row.won)}</td>
-            <td>${countCell(row.drawn)}</td>
-            <td>${countCell(row.lost)}</td>
-            <td>${countCell(row.byes)}</td>
-            <td>${countCell(row.walkovers)}</td>
-            <td>${countCell(row.points)}</td>
-          </tr>`).join('')}
-        </tbody>
-      </table>
-    </div>
+    <ol class="standings-list">
+      ${table.rows.map((row) => `<li class="${sameName(row.team, team.name) ? 'us' : ''}">
+        <div class="standing-top">
+          <span class="standing-pos">${escapeHtml(row.position)}</span>
+          <strong>${escapeHtml(shortTeam(row.team))}</strong>
+          <b>${escapeHtml(countCell(row.points))} pts</b>
+        </div>
+        <p class="standing-stats" aria-label="${escapeHtml(standingStats(row))}">P ${escapeHtml(countCell(row.played))} · W ${escapeHtml(countCell(row.won))} · D ${escapeHtml(countCell(row.drawn))} · L ${escapeHtml(countCell(row.lost))} · Bye ${escapeHtml(countCell(row.byes))} · W/O ${escapeHtml(countCell(row.walkovers))}</p>
+      </li>`).join('')}
+    </ol>
     <p class="source">Last checked ${escapeHtml(when)}. <a href="${escapeHtml(table.sourceUrl)}">League table</a></p>
   </section>`
 }
@@ -316,7 +318,7 @@ function resultWhen(row) {
 function fixturesPanel(data, team) {
   return `${formStrip(team.id)}<ul class="fixture-list">
     ${team.fixtures.map((fixture) => {
-      const note = fixture.status === 'removed' ? 'CANCELLED' : changeSummary(fixture)
+      const note = fixture.status === 'removed' ? 'CANCELLED' : changeSummary(fixture, nowStamp())
       const classes = ['fixture-card', fixture.status === 'removed' ? 'removed' : '', fixture.bye ? 'bye' : ''].filter(Boolean).join(' ')
       const extra = fixture.bye
         ? ''

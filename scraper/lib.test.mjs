@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { ageGroup, dateLabel, formatPlace, formatTableWhatsApp, formatWhatsApp, meetingsAgainst, recentResults } from '../format.mjs'
+import { ageGroup, changeIsCurrent, changeSummary, dateLabel, formatPlace, formatTableWhatsApp, formatWhatsApp, meetingsAgainst, recentResults } from '../format.mjs'
 import {
   diffFixtures,
   displayTeam,
@@ -420,4 +420,28 @@ test('previous meetings against the next opponent stay in date order', () => {
     outcome: `a${month}`,
   }))
   assert.deepEqual(recentResults(anyone, 'slayers').map((row) => row.outcome), ['a2', 'a3', 'a4', 'a5', 'a6'])
+})
+
+test('old new and changed badges fade, while moved and cancelled stay', () => {
+  const staleNew = { change: { type: 'new', detectedAt: '2026-11-22T14:47', previous: null } }
+  const freshChange = {
+    division: 'Division 2',
+    change: { type: 'updated', detectedAt: '2026-12-31T17:57', previous: { division: 'Division 1' } },
+  }
+  const moved = { change: { type: 'moved', detectedAt: '2026-12-17T23:29', previous: { date: '2027-01-14', time: '19:30' } } }
+  const cancelled = { status: 'removed', change: { type: 'removed', detectedAt: '2026-11-28T01:18', previous: null } }
+  assert.equal(changeIsCurrent(staleNew, '2026-12-31T18:01'), false)
+  assert.equal(changeSummary(staleNew, '2026-12-31T18:01'), '')
+  assert.equal(changeIsCurrent(freshChange, '2026-12-31T18:01'), true)
+  assert.equal(changeSummary(freshChange, '2026-12-31T18:01'), 'Changed: now Division 2')
+  assert.equal(changeIsCurrent(moved, '2026-12-31T18:01'), true)
+  assert.equal(changeIsCurrent(cancelled, '2026-12-31T18:01'), true)
+})
+
+test('a blank division is described as not listed yet', () => {
+  const fixture = {
+    division: '',
+    change: { type: 'updated', detectedAt: '2026-12-31T17:57', previous: { division: 'Division 2' } },
+  }
+  assert.equal(changeSummary(fixture, '2026-12-31T18:01'), 'Division not listed yet')
 })

@@ -473,65 +473,60 @@ body.has-copy main { padding-bottom: calc(108px + env(safe-area-inset-bottom)); 
 
 .standings .league { margin: 4px 0 12px; color: #b7cfc0; }
 
-.standings-wrap {
-  overflow-x: auto;
+.standings-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
   background: var(--card);
   color: var(--ink);
   border-radius: 12px;
+  overflow: hidden;
 }
 
-.standings table {
-  width: 100%;
-  table-layout: fixed;
-  border-collapse: collapse;
-  font-family: Bahnschrift, "Arial Narrow", "Segoe UI", sans-serif;
-  font-size: 0.78rem;
-  font-variant-numeric: tabular-nums;
-}
-
-.standings th, .standings td {
-  padding: 6px 2px;
-  text-align: center;
-  white-space: nowrap;
+.standings-list li {
+  padding: 12px 14px;
   border-bottom: 1px solid #e1eee6;
 }
 
-.standings tbody tr:last-child td { border-bottom: 0; }
+.standings-list li:last-child { border-bottom: 0; }
 
-.standings th:first-child, .standings td:first-child { width: 1.35rem; }
-
-.standings th:nth-child(2), .standings td:nth-child(2) {
-  width: 36%;
-  padding-left: 6px;
-  padding-right: 4px;
-  text-align: left;
-  white-space: normal;
-  line-height: 1.15;
+.standing-top {
+  display: grid;
+  grid-template-columns: 1.6rem minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: baseline;
 }
 
-.standings th:nth-child(n + 3),
-.standings td:nth-child(n + 3) { width: 8.2%; }
+.standing-pos,
+.standing-top strong,
+.standing-top b {
+  font-family: Bahnschrift, "Arial Narrow", "Segoe UI", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
 
-.standings th {
-  background: #e7f1ea;
-  color: #3d5246;
-  font-size: 0.62rem;
+.standing-pos { color: var(--muted); font-weight: 700; }
+
+.standing-top strong {
+  font-size: 1.05rem;
   font-weight: 700;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  border-bottom: 2px solid #c3d8cb;
+  line-height: 1.2;
 }
 
-.standings tbody tr:nth-child(odd) td { background: #fff; }
-.standings tbody tr:nth-child(even) td { background: #f2f7f3; }
+.standing-top b { font-size: 1.05rem; }
 
-.standings td:last-child, .standings th:last-child { font-weight: 800; }
+.standing-stats {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
 
-.standings tr.us td {
+.standings-list li.us {
   background: #dff3e8;
   color: var(--new);
-  font-weight: 700;
 }
+
+.standings-list li.us .standing-pos,
+.standings-list li.us .standing-stats { color: var(--new); }
 
 .standings .source { margin-top: 10px; }
 
@@ -598,4 +593,19 @@ body.has-copy main { padding-bottom: calc(108px + env(safe-area-inset-bottom)); 
   font-family: Bahnschrift, "Arial Narrow", "Segoe UI", sans-serif;
   font-size: 1.2rem;
   font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .top { padding: 10px 14px 10px; }
+  .brand { gap: 12px; }
+  .logo {
+    width: 44px;
+    height: 44px;
+    box-shadow: 0 0 0 2px var(--green), 0 0 0 4px var(--silver);
+  }
+  .wordmark { display: none; }
+  h1 { font-size: 1.7rem; }
+  .checked { margin-top: 2px; font-size: 0.82rem; }
+  .admin-switch { margin-top: 6px; }
+  main { padding-top: 14px; }
 }

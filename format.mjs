@@ -74,24 +74,49 @@ export function formatPlace(hall, court) {
   return `${hall}, ${courtLabel}`
 }
 
-export function changeSummary(fixture) {
+const FRESH_DAYS = 7
+
+function dayNumber(stamp) {
+  const [year, month, day] = String(stamp ?? '').slice(0, 10).split('-').map(Number)
+  if (!year || !month || !day) return null
+  return Date.UTC(year, month - 1, day) / 86400000
+}
+
+export function changeIsCurrent(fixture, nowStamp = '') {
+  const change = fixture?.change
+  if (!change) return false
+  if (fixture.status === 'removed' || change.type === 'removed' || change.type === 'moved') return true
+  if (!change.detectedAt || !nowStamp) return true
+  const detected = dayNumber(change.detectedAt)
+  const now = dayNumber(nowStamp)
+  if (detected == null || now == null) return true
+  return now - detected <= FRESH_DAYS
+}
+
+export function changeSummary(fixture, nowStamp = '') {
   const change = fixture.change
   if (!change) return ''
-  if (change.type === 'new') return 'NEW'
+  if (change.type === 'new') return changeIsCurrent(fixture, nowStamp) ? 'NEW' : ''
   if (change.type === 'removed') return 'CANCELLED'
   if (change.type === 'moved') {
     const when = dateLabel(change.previous.date, fixture.date)
     const clock = change.previous.time ? `, ${change.previous.time}` : ''
     return `MOVED: was ${when}${clock}`
   }
+  if (!changeIsCurrent(fixture, nowStamp)) return ''
   const previous = change.previous ?? {}
   const bits = []
   if (previous.time) bits.push(`time was ${previous.time}`)
   if (previous.hall) bits.push(`hall was ${previous.hall}`)
   if (previous.court) bits.push(`court was ${/^\d+$/.test(String(previous.court)) ? `Court ${previous.court}` : previous.court}`)
   if (previous.opponent) bits.push(`opponent was ${previous.opponent}`)
-  if (previous.division) bits.push(`division was ${previous.division}`)
-  return bits.length ? `CHANGED: ${bits.join(', ')}` : ''
+  if (previous.division && !fixture.division) bits.push('division not listed yet')
+  else if (previous.division && fixture.division) bits.push(`now ${fixture.division}`)
+  else if (previous.division) bits.push(`division was ${previous.division}`)
+  if (!bits.length) return ''
+  if (bits.length === 1 && bits[0] === 'division not listed yet') return 'Division not listed yet'
+  if (bits.length === 1 && bits[0].startsWith('now ')) return `Changed: ${bits[0]}`
+  return `CHANGED: ${bits.join(', ')}`
 }
 
 export function formatClock(time) {
@@ -109,7 +134,7 @@ function copyHall(hall) {
 export function formatWhatsApp(_teamName, fixtures, nowStamp = '') {
   return fixtures.map((fixture) => {
     const lines = []
-    const note = fixture.status === 'removed' ? 'CANCELLED' : changeSummary(fixture)
+    const note = fixture.status === 'removed' ? 'CANCELLED' : changeSummary(fixture, nowStamp)
     if (note && note !== 'NEW') lines.push(note)
     const body = [`📅 ${dateLabel(fixture.date, nowStamp)}`]
     if (fixture.bye) body.push('❌ Bye')
