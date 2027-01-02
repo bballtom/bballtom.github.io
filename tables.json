@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T00:04",
+  "checkedAt": "2027-01-02T00:30",
   "timezone": "Europe/London",
   "season": "Winter Season 26",
   "tables": [
@@ -515,6 +515,17 @@
         },
         {
           "position": 3,
+          "team": "Devils",
+          "played": 10,
+          "won": 3,
+          "drawn": 1,
+          "lost": 4,
+          "byes": 2,
+          "walkovers": 0,
+          "points": 21
+        },
+        {
+          "position": 4,
           "team": "Spirits",
           "played": 9,
           "won": 5,
@@ -523,17 +534,6 @@
           "byes": 1,
           "walkovers": 1,
           "points": 20
-        },
-        {
-          "position": 4,
-          "team": "Devils",
-          "played": 9,
-          "won": 3,
-          "drawn": 1,
-          "lost": 4,
-          "byes": 1,
-          "walkovers": 0,
-          "points": 18
         },
         {
           "position": 5,
